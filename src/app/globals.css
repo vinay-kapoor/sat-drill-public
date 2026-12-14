@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #fafaf8;
+  --ink: #1d2230;
+  --muted: #6c7280;
+  --line: #e2e3de;
+  --panel: #f0f1ec;
+  --accent: #2b4bc8;
+  --accent-ink: #ffffff;
+  --ok: #1e7b4e;
+  --ok-tint: #e6f3ec;
+  --bad: #b23a2e;
+  --bad-tint: #f8e7e4;
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-passage: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-panel: var(--panel);
+  --color-accent: var(--accent);
+  --color-ok: var(--ok);
+  --color-ok-tint: var(--ok-tint);
+  --color-bad: var(--bad);
+  --color-bad-tint: var(--bad-tint);
+  --font-ui: var(--font-ui);
+  --font-passage: var(--font-passage);
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+}
+
+.passage {
+  font-family: var(--font-passage);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.mathtext {
+  font-variant-numeric: tabular-nums;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
