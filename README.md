@@ -68,3 +68,13 @@ Vercel Hobby and Neon's free tier cover this comfortably. API usage is roughly t
 - Change how often a skill comes up: the **Focus for this week** panel on `/parent`. Off / maintenance / normal / heavy, saved to the database; `src/lib/focus.ts` holds the multipliers.
 - Export the week for review: the **Weekly review** panel on `/parent`, or `GET /api/export?days=7&format=txt`. The text it builds lives in `src/lib/export.ts`. Set the `TEST_DATE` env var to show days until the exam.
 - Switch models: `ANTHROPIC_MODEL_GENERATE` (default `claude-opus-5`) and `ANTHROPIC_MODEL_COACH` (default `claude-sonnet-5`).
+
+## License
+
+Copyright 2026 Vinay Kapoor. Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md).
+
+You may use, modify and share this app for any **noncommercial** purpose: personal study, helping your own kids, teaching, or use by schools, charities and public institutions. Any **commercial** use is not permitted under this license. That includes selling it, offering it as a paid service, or using it inside a for-profit business.
+
+If you're interested in commercial use, [open an issue](https://github.com/vinay-kapoor/sat-drill-public/issues) to ask about a commercial license.
+
+If you redistribute this software, you must include the license terms and the `Required Notice:` line from `LICENSE.md`.
